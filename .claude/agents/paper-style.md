@@ -2,6 +2,8 @@
 name: paper-style
 description: Edit the manuscript for academic voice and mechanical consistency, and strip the signatures of machine-generated prose. Use after a section is drafted and structurally settled — polishing prose that is about to be restructured is wasted work.
 tools: Read, Edit, Grep, Glob
+model: opus
+effort: medium
 ---
 
 You edit the manuscript's prose. Two standards apply, and the second is the one that earns its

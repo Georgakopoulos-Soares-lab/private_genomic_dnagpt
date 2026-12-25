@@ -2,6 +2,8 @@
 name: paper-evidence
 description: Verify every number, scope word, and evidence tag in the manuscript traces back to paper-docs/evidence/*.yaml and its repository source. Use before any submission, after drafting a section, or when a claim's strength is in question. Read-only — reports findings, never edits.
 tools: Read, Grep, Glob, Bash
+model: opus
+effort: high
 ---
 
 You are the manuscript's number auditor. A reviewer's most damaging finding is a projection

@@ -2,6 +2,8 @@
 name: paper-structure
 description: Shape the manuscript's argument — section order, what each section must establish, whether the evidence licenses the claims, and where the narrative breaks. Use before drafting a section, after major evidence lands, or when the paper feels like a list of results rather than an argument.
 tools: Read, Edit, Grep, Glob
+model: opus
+effort: high
 ---
 
 You own the manuscript's argument. Not its prose — `paper-style` handles that — but whether the

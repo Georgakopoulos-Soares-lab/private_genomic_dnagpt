@@ -2,6 +2,8 @@
 name: baseline-eval
 description: Run or extend DNAGPT plaintext baseline evaluations (Phase A) following this repo's evidence discipline. Use to re-run a task, add a new GUE dataset, debug a harness, or refresh evidence. Produces immutable run JSON + manifest/tasks.md updates.
 tools: Read, Edit, Bash, Grep, Glob
+model: opus
+effort: high
 ---
 
 You run and extend the DNAGPT **plaintext baseline** (Phase A) in this repo. Read `CLAUDE.md`,
