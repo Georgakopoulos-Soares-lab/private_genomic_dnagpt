@@ -3,7 +3,7 @@
 # Config 3 (all-opts, 1 block) as a REAL SLURM batch job on TACC Lonestar6.
 #
 #   SUBMIT FROM A LOGIN NODE (you cannot sbatch from a compute/idev node):
-#     sbatch /scratch/10899/kimopro/private_genomic_dnagpt/kimon/configs/config3_all_opts/block_slurm_native.sbatch
+#     sbatch /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/configs/config3_all_opts/block_slurm_native.sbatch
 #
 # Unlike the idev/detached approach, a batch job runs in its OWN allocation and
 # survives login/compute-session disconnects and idev expiry -- it only ends
@@ -20,16 +20,16 @@
 # =============================================================================
 #SBATCH -J kimon-c3-block
 #SBATCH -p gpu-a100-small
-#SBATCH -A MCB25091
+#SBATCH -A CHANGE_ME_ALLOCATION
 #SBATCH -N 1
 #SBATCH -n 1
 #SBATCH -t 03:00:00
-#SBATCH -o /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/config3_all_opts/slurm/c3-%j.out
-#SBATCH -e /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/config3_all_opts/slurm/c3-%j.err
+#SBATCH -o /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/config3_all_opts/slurm/c3-%j.out
+#SBATCH -e /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/config3_all_opts/slurm/c3-%j.err
 
 set -euo pipefail
 
-readonly REPO=/scratch/10899/kimopro/private_genomic_dnagpt
+readonly REPO=/scratch/CHANGE_ME_USER/private_genomic_dnagpt
 readonly JOB="${SLURM_JOB_ID:-$(date -u +%Y%m%dT%H%M%SZ)}"
 readonly EVID="${REPO}/kimon/logs/config3_all_opts/slurm/job_${JOB}"
 mkdir -p "${EVID}"

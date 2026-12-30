@@ -7,15 +7,15 @@
 # misses, which happen within the first ~5 minutes.
 #SBATCH -J kimon-v4diag
 #SBATCH -p gpu-a100-dev
-#SBATCH -A MCB25091
+#SBATCH -A CHANGE_ME_ALLOCATION
 #SBATCH -N 1
 #SBATCH -n 1
 #SBATCH -c 32
 #SBATCH -t 00:15:00
-#SBATCH -o /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/v4diag-%j.out
-#SBATCH -e /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/v4diag-%j.err
+#SBATCH -o /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/v4diag-%j.out
+#SBATCH -e /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/v4diag-%j.err
 set -euo pipefail
-readonly REPO=/scratch/10899/kimopro/private_genomic_dnagpt
+readonly REPO=/scratch/CHANGE_ME_USER/private_genomic_dnagpt
 cd "${REPO}"
 export REPO_ROOT="${REPO}"
 # shellcheck disable=SC1091

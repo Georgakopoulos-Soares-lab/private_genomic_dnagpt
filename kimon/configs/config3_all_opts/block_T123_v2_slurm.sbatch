@@ -14,21 +14,21 @@
 #                  TEST_E/F/G BEFORE this was wired in).
 #
 #   SUBMIT FROM A LOGIN NODE:
-#     sbatch /scratch/10899/kimopro/private_genomic_dnagpt/kimon/configs/config3_all_opts/block_T123_v2_slurm.sbatch
+#     sbatch /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/configs/config3_all_opts/block_T123_v2_slurm.sbatch
 #
 # Uses all cores (OMP_NUM_THREADS = cores on the node). Output on /scratch.
 #SBATCH -J kimon-T123v2-block
 #SBATCH -p gpu-a100-dev
-#SBATCH -A MCB25091
+#SBATCH -A CHANGE_ME_ALLOCATION
 #SBATCH -N 1
 #SBATCH -n 1
 #SBATCH -c 32
 #SBATCH -t 01:00:00
-#SBATCH -o /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/config3_all_opts/slurm/T123v2-%j.out
-#SBATCH -e /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/config3_all_opts/slurm/T123v2-%j.err
+#SBATCH -o /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/config3_all_opts/slurm/T123v2-%j.out
+#SBATCH -e /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/config3_all_opts/slurm/T123v2-%j.err
 set -euo pipefail
 
-readonly REPO=/scratch/10899/kimopro/private_genomic_dnagpt
+readonly REPO=/scratch/CHANGE_ME_USER/private_genomic_dnagpt
 readonly JOB="${SLURM_JOB_ID:-$(date -u +%Y%m%dT%H%M%SZ)}"
 readonly EVID="${REPO}/kimon/logs/config3_all_opts/slurm/T123v2_job_${JOB}"
 mkdir -p "${EVID}"

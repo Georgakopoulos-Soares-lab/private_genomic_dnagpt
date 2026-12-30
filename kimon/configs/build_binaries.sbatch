@@ -21,16 +21,16 @@
 #
 #SBATCH -J kimon-build
 #SBATCH -p gpu-a100-dev
-#SBATCH -A MCB25091
+#SBATCH -A CHANGE_ME_ALLOCATION
 #SBATCH -N 1
 #SBATCH -n 1
 #SBATCH -c 32
 #SBATCH -t 01:00:00
-#SBATCH -o /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/build/slurm-%j.out
-#SBATCH -e /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/build/slurm-%j.err
+#SBATCH -o /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/build/slurm-%j.out
+#SBATCH -e /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/build/slurm-%j.err
 set -euo pipefail
 
-readonly REPO=/scratch/10899/kimopro/private_genomic_dnagpt
+readonly REPO=/scratch/CHANGE_ME_USER/private_genomic_dnagpt
 cd "${REPO}"
 mkdir -p "${REPO}/kimon/logs/build"
 
