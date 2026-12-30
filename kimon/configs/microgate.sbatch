@@ -10,21 +10,21 @@
 #     727 weight-tile encrypts, currently fully serial and GPU-idle).
 #
 #   SUBMIT FROM A LOGIN NODE:
-#     sbatch /scratch/10899/kimopro/private_genomic_dnagpt/kimon/configs/microgate.sbatch
+#     sbatch /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/configs/microgate.sbatch
 #
 # PASS = TEST_A/B/D/E/F maxdiff ~0 (<1e-6), TEST_C/G OK with maxdiff_after
 # ~0, MICROGATE_DONE, no crash.
 #SBATCH -J kimon-microgate
 #SBATCH -p gpu-a100-dev
-#SBATCH -A MCB25091
+#SBATCH -A CHANGE_ME_ALLOCATION
 #SBATCH -N 1
 #SBATCH -n 1
 #SBATCH -c 32
 #SBATCH -t 00:20:00
-#SBATCH -o /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/microgate/slurm/mg-%j.out
-#SBATCH -e /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/microgate/slurm/mg-%j.err
+#SBATCH -o /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/microgate/slurm/mg-%j.out
+#SBATCH -e /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/microgate/slurm/mg-%j.err
 set -euo pipefail
-readonly REPO=/scratch/10899/kimopro/private_genomic_dnagpt
+readonly REPO=/scratch/CHANGE_ME_USER/private_genomic_dnagpt
 cd "${REPO}"
 # shellcheck disable=SC1091
 source "${REPO}/kimon/env/tacc_env.sh"

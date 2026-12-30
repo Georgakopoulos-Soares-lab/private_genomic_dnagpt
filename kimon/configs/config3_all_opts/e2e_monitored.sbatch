@@ -7,7 +7,7 @@
 #SBATCH -n 1
 #SBATCH -c 32
 #SBATCH -t 48:00:00
-#SBATCH -A MCB25091
+#SBATCH -A CHANGE_ME_ALLOCATION
 #
 # Config 3 e2e (all 12 DNAGPT blocks + GSR head, T=103, 1 GPU, diagonal-vector
 # cache per block), hardened for the real, resource-committing long run:

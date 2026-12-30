@@ -58,9 +58,9 @@ from pathlib import Path
 
 import numpy as np
 
-FIXTURE_DIR = Path(
-    "/Users/galano/Developer/patternforge/utexas/dna-gpt/checkpoints/"
-    "fhe_exports/gsr_pos0_block0_t103_d63353abdc1a_52d046d1fcf0"
+FIXTURE_DIR = (
+    Path(__file__).resolve().parents[2]
+    / "checkpoints/fhe_exports/gsr_pos0_block0_t103_d63353abdc1a_52d046d1fcf0"
 )
 
 D = 768

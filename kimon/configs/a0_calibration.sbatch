@@ -38,7 +38,7 @@
 # node + matched binary.
 #
 #   SUBMIT FROM A LOGIN NODE:
-#     sbatch /scratch/10899/kimopro/private_genomic_dnagpt/kimon/configs/a0_calibration.sbatch
+#     sbatch /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/configs/a0_calibration.sbatch
 #
 #   Knobs (all optional):
 #     KIMON_OMP=N            thread count for both phases      (default 32)
@@ -47,16 +47,16 @@
 #
 #SBATCH -J kimon-a0-calib
 #SBATCH -p gpu-a100-dev
-#SBATCH -A MCB25091
+#SBATCH -A CHANGE_ME_ALLOCATION
 #SBATCH -N 1
 #SBATCH -n 1
 #SBATCH -c 128
 #SBATCH -t 02:00:00
-#SBATCH -o /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/a0_calibration/slurm/a0-%j.out
-#SBATCH -e /scratch/10899/kimopro/private_genomic_dnagpt/kimon/logs/a0_calibration/slurm/a0-%j.err
+#SBATCH -o /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/a0_calibration/slurm/a0-%j.out
+#SBATCH -e /scratch/CHANGE_ME_USER/private_genomic_dnagpt/kimon/logs/a0_calibration/slurm/a0-%j.err
 set -euo pipefail
 
-readonly REPO=/scratch/10899/kimopro/private_genomic_dnagpt
+readonly REPO=/scratch/CHANGE_ME_USER/private_genomic_dnagpt
 readonly JOB="${SLURM_JOB_ID:-$(date -u +%Y%m%dT%H%M%SZ)}"
 readonly EVID="${REPO}/kimon/logs/a0_calibration/a0_job_${JOB}"
 mkdir -p "${EVID}"
